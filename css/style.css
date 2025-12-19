@@ -1,0 +1,12 @@
+header{
+    position: relative;
+    top: 0px;
+    border : 2px solid black;
+    padding: 5px;
+    width: 100vw;
+    display: flex;
+}
+
+/* body{
+    background-image: url('/P5sound-main/images/4a1b04564888eeda76d049f51f4f5d1a.jpg')
+} */
